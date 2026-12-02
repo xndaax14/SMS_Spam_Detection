@@ -1,0 +1,29 @@
+{
+  "dataset_name": "SMS Spam Collection",
+  "dataset_page": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+  "dataset_download_url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+  "dataset_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "downloaded_at_utc": "2026-11-17T13:37:34.983038+00:00",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "duplicate_rows_removed": 403,
+  "conflicting_text_groups_excluded": 0,
+  "split": {
+    "strategy": "stratified train/test split",
+    "train_fraction": 0.8,
+    "test_fraction": 0.2,
+    "random_seed": 42
+  },
+  "model": {
+    "vectorizer": "TfidfVectorizer",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "sublinear_tf": true,
+    "classifier": "MultinomialNB",
+    "alpha": 1.0,
+    "controlled_change": "lowercase=True versus lowercase=False"
+  },
+  "scikit_learn_version": "1.8.0"
+}

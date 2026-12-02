@@ -1,0 +1,67 @@
+{
+  "dataset_rows_before_deduplication": 5574,
+  "dataset_rows_after_deduplication": 5171,
+  "raw_class_counts": {
+    "ham": 4827,
+    "spam": 747
+  },
+  "retained_class_counts": {
+    "ham": 4518,
+    "spam": 653
+  },
+  "train_size": 4136,
+  "test_size": 1035,
+  "seed": 42,
+  "test_fraction": 0.2,
+  "spam_is_positive_class": true,
+  "models": {
+    "Always ham baseline": {
+      "accuracy": 0.8734299516908213,
+      "spam_precision": 0.0,
+      "spam_recall": 0.0,
+      "spam_f1": 0.0,
+      "confusion_matrix": [
+        [
+          904,
+          0
+        ],
+        [
+          131,
+          0
+        ]
+      ]
+    },
+    "TF-IDF + NB (lowercase)": {
+      "accuracy": 0.9632850241545894,
+      "spam_precision": 1.0,
+      "spam_recall": 0.7099236641221374,
+      "spam_f1": 0.8303571428571429,
+      "confusion_matrix": [
+        [
+          904,
+          0
+        ],
+        [
+          38,
+          93
+        ]
+      ]
+    },
+    "TF-IDF + NB (case preserved)": {
+      "accuracy": 0.9623188405797102,
+      "spam_precision": 1.0,
+      "spam_recall": 0.7022900763358778,
+      "spam_f1": 0.8251121076233184,
+      "confusion_matrix": [
+        [
+          904,
+          0
+        ],
+        [
+          39,
+          92
+        ]
+      ]
+    }
+  }
+}
